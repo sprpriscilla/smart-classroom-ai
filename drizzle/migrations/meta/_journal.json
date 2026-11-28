@@ -8,6 +8,13 @@
       "when": 1795856009075,
       "tag": "0000_smart_classroom_schema",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795856422980,
+      "tag": "0001_secure_roles_and_load_students",
+      "breakpoints": true
     }
   ]
 }
