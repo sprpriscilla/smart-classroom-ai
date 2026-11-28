@@ -15,6 +15,13 @@
       "when": 1795856422980,
       "tag": "0001_secure_roles_and_load_students",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795856561857,
+      "tag": "0002_bootstrap_first_teacher",
+      "breakpoints": true
     }
   ]
 }
